@@ -4,4 +4,6 @@ package-lock.json
 yarn.lock
 
 # env files (secrets - never commit)
-config.bat
+
+# env files (secrets - never commit)
+.env*
